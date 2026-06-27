@@ -33,9 +33,9 @@
 
 
     <scm>
-        <connection>scm:git:git://github.com/treblereel/jakarta4g-cdi.git</connection>
-        <developerConnection>scm:git:ssh://github.com/treblereel/jakarta4g-cdi.git</developerConnection>
-        <url>https://github.com/treblereel/jakarta4g-cdi/tree/master</url>
+        <connection>scm:git:git://github.com/treblereel/jakarta4g-jax-rs.git</connection>
+        <developerConnection>scm:git:ssh://github.com/treblereel/jakarta4g-jax-rs.git</developerConnection>
+        <url>https://github.com/treblereel/jakarta4g-jax-rs/tree/master</url>
         <tag>HEAD</tag>
     </scm>
 
@@ -56,6 +56,15 @@
         <name>Treblereel</name>
         <url>https://github.com/treblereel</url>
     </organization>
+
+    <developers>
+        <developer>
+            <id>developers</id>
+            <name>Jakarta REST API Developers</name>
+            <email>rest-dev@eclipse.org</email>
+            <url>https://github.com/jakartaee/rest/graphs/contributors</url>
+        </developer>
+    </developers>
 
     <properties>
         <maven.compiler.source>11</maven.compiler.source>
